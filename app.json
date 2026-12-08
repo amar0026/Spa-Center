@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Member Voucher",
+    "slug": "member-voucher",
+    "scheme": "membervoucher",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#06325A",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.membervoucher.app"
+    },
+    "android": {
+      "package": "com.membervoucher.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#F26405"
+      }
+    },
+    "web": { "bundler": "metro", "favicon": "./assets/favicon.png" },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-font",
+      "expo-web-browser",
+      ["expo-splash-screen", { "backgroundColor": "#06325A", "image": "./assets/logo.png", "imageWidth": 140 }],
+      ["expo-image-picker", { "photosPermission": "Allow access to your photos to set a profile picture." }]
+    ]
+  }
+}
